@@ -1,5 +1,11 @@
 # Fastest Run-Length Decoder (Python 3.13)
 
+[![make.fun](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8)
+![rank](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/Suolainen7/makefun-rle-decoder/rank.svg)
+![reward](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/Suolainen7/makefun-rle-decoder/reward.svg)
+
+Entry for the make.fun bounty [Fastest Run-Length Decoder in Python 3.13](https://make.fun/bounty/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8).
+
 Reads one run-length encoded line from standard input — a lowercase letter
 `a`–`z` followed by a positive decimal count, repeated (e.g. `a3b2c1`) — and
 writes the decoded string (`aaabbc`) to standard output.
